@@ -3,8 +3,11 @@ package gepar.model;
 public class Animal {
     private Long id;
     private String nome;
-    private String especie;
-    private String raca;
+    private Integer idade;
+    private Boolean castracao;
+    private String sexo;
+    private String pelagem;
+    private String porte;
     private String descricao;
     private String foto;
     private String situacao;
@@ -25,43 +28,67 @@ public class Animal {
         this.nome = nome;
     }
 
-    public String getEspecie() {
-    return especie;
-}
+    public Integer getIdade() {
+        return idade;
+    }
 
-public void setEspecie(String especie) {
-    this.especie = especie;
-}
+    public void setIdade(Integer idade) {
+        this.idade = idade;
+    }
 
-public String getRaca() {
-    return raca;
-}
+    public Boolean getCastracao() {
+        return castracao;
+    }
 
-public void setRaca(String raca) {
-    this.raca = raca;
-}
+    public void setCastracao(Boolean castracao) {
+        this.castracao = castracao;
+    }
 
-public String getDescricao() {
-    return descricao;
-}
+    public String getSexo() {
+        return sexo;
+    }
 
-public void setDescricao(String descricao) {
-    this.descricao = descricao;
-}
+    public void setSexo(String sexo) {
+        this.sexo = sexo;
+    }
 
-public String getFoto() {
-    return foto;
-}
+    public String getPelagem() {
+        return pelagem;
+    }
 
-public void setFoto(String foto) {
-    this.foto = foto;
-}
+    public void setPelagem(String pelagem) {
+        this.pelagem = pelagem;
+    }
 
-public String getSituacao() {
-    return situacao;
-}
+    public String getPorte() {
+        return porte;
+    }
 
-public void setSituacao(String situacao) {
-    this.situacao = situacao;
-}
+    public void setPorte(String porte) {
+        this.porte = porte;
+    }
+
+    public String getDescricao() {
+        return descricao;
+    }
+
+    public void setDescricao(String descricao) {
+        this.descricao = descricao;
+    }
+
+    public String getFoto() {
+        return foto;
+    }
+
+    public void setFoto(String foto) {
+        this.foto = foto;
+    }
+
+    public String getSituacao() {
+        return situacao;
+    }
+
+    public void setSituacao(String situacao) {
+        this.situacao = situacao;
+    }
 }
