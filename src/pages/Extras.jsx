@@ -1,9 +1,23 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Social } from '../components/Layout.jsx';
-import { depoimentos } from '../services/conteudo.js';
 
 export function Historias() {
+  const historias = [
+    {
+      id: 1,
+      animal: 'Pretinha 🐱',
+      texto:
+        'Há 11 meses, a gatinha Pretinha ganhou uma nova história e um novo lar. Hoje, ela está muito feliz, cheia de amor para dar e receber.',
+    },
+    {
+      id: 2,
+      animal: 'Mais um final feliz! 🐶',
+      texto:
+        'Esta linda cachorrinha foi adotada e agora terá uma vida cheia de amor, carinho e cuidado.',
+    },
+  ];
+
   return (
     <section className="wrap section">
 
@@ -14,50 +28,32 @@ export function Historias() {
       <h1>Histórias felizes</h1>
 
       <p>
-        Um espaço para celebrar os animais que
-        encontraram uma família.
+        Cada adoção é uma nova oportunidade de amor,
+        carinho e felicidade.
       </p>
 
       <div className="cards">
 
-        {depoimentos.map(d => (
-          <article key={d.id}>
+        {historias.map(historia => (
+          <article key={historia.id}>
 
-            {d.foto && (
-              <img
-                className="story-photo"
-                src={d.foto}
-                alt={d.animal}
-              />
-            )}
+            <h3>{historia.animal}</h3>
 
-            <h3>{d.animal}</h3>
-            <blockquote>{d.texto}</blockquote>
-            <p>{d.tutor}</p>
+            <blockquote>
+              {historia.texto}
+            </blockquote>
+
+            <p>❤️ Uma nova vida, uma nova família!</p>
 
           </article>
         ))}
-
-        {!depoimentos.length && (
-          <article>
-
-            <h3>Em breve, histórias reais</h3>
-
-            <p>
-              Os depoimentos e fotos serão publicados
-              após autorização das famílias.
-            </p>
-
-            <Social />
-
-          </article>
-        )}
 
       </div>
 
     </section>
   );
 }
+
 
 export function FAQ() {
 
